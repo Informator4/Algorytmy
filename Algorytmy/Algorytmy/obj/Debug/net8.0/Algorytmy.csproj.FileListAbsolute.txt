@@ -1,0 +1,14 @@
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\Algorytmy.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\Algorytmy.AssemblyInfoInputs.cache
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\Algorytmy.AssemblyInfo.cs
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\Algorytmy.csproj.CoreCompileInputs.cache
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\bin\Debug\net8.0\Algorytmy.exe
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\bin\Debug\net8.0\Algorytmy.deps.json
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\bin\Debug\net8.0\Algorytmy.runtimeconfig.json
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\bin\Debug\net8.0\Algorytmy.dll
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\bin\Debug\net8.0\Algorytmy.pdb
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\Algorytmy.dll
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\refint\Algorytmy.dll
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\Algorytmy.pdb
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\Algorytmy.genruntimeconfig.cache
+C:\Users\Mateusz\source\repos\Algorytmy\Algorytmy\obj\Debug\net8.0\ref\Algorytmy.dll
