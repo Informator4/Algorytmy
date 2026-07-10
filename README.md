@@ -1,2 +1,2 @@
 # Projekt na Zaawansowane algorytmy i struktury danych
-W tym prepo znajduje się plik pdf i sam projekt.
+W tym repozytorium znajduje się plik pdf i sam projekt.
